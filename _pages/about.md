@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! My name is Seungyoo Shin, and I am a PhD candidate in Economics at Boston University.
+Welcome! My name is Seungyoo Shin, and I am a Ph.D. candidate in Economics at Boston University.
 
 <p style="text-align: justify; text-justify: inter-word;">
 My research interests are in international trade and multinational firms. I study how host-country policies shape the markets foreign affiliates serve and where multinational firms expand. I also study how multinational firms allocate managerial resources across countries.
@@ -20,7 +20,7 @@ I am on the 2026-2027 job market and will be available for interviews.
 </p>
 
 <p style="text-align: justify; text-justify: inter-word;">
-Prior to my PhD, I completed an MA in Economics and a BS in Mathematics and Financial Engineering at Korea University.
+Prior to my Ph.D., I completed an M.A. in Economics and a B.S. in Mathematics and Financial Engineering at Korea University.
 </p>
 
 <p style="text-align: justify; text-justify: inter-word;">
